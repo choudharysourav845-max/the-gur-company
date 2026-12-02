@@ -1,0 +1,339 @@
+
+.cart-items-section {
+  padding: var(--site-section-space) var(--site-content-gutter);
+  background: #fff8ef;
+}
+
+.cart-items-container {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(280px, 0.9fr);
+  align-items: start;
+  gap: 28px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.cart-items-left {
+  min-width: 0;
+  padding: 28px;
+  border: 1px solid #efe2d3;
+  border-radius: 20px;
+  background: #fffdf9;
+  box-shadow: 0 5px 18px rgba(95, 57, 32, 0.06);
+}
+
+.cart-items-heading {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.cart-items-heading h2 {
+  margin: 0;
+  color: #743e25;
+  font-family: "Fredoka", sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.cart-items-heading span {
+  padding: 8px 13px;
+  border-radius: 999px;
+  background: #fff2dc;
+  color: #a45d35;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cart-product {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 0;
+  border-top: 1px solid #efe2d3;
+}
+
+.cart-product-image {
+  display: grid;
+  width: 104px;
+  height: 104px;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid #f1e7dc;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.cart-product-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cart-product-details {
+  min-width: 0;
+}
+
+.cart-product-details h3 {
+  margin: 0 0 6px;
+  color: #743e25;
+  font-family: "Fredoka", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.cart-product-price {
+  margin: 0 0 13px;
+  color: #a45d35;
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.cart-product-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid #e8d8c6;
+  border-radius: 999px;
+  background: #fffaf4;
+}
+
+.quantity-control button {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: none;
+  background: transparent;
+  color: #743e25;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.quantity-control button:hover {
+  background: #fff0dd;
+}
+
+.quantity-control span {
+  min-width: 30px;
+  text-align: center;
+  color: #743e25;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+}
+
+.cart-remove {
+  padding: 5px 0;
+  border: none;
+  background: transparent;
+  color: #a45d35;
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.cart-remove:hover {
+  color: #743e25;
+  text-decoration: underline;
+}
+
+.cart-line-total {
+  color: #743e25;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.cart-summary {
+  position: sticky;
+  top: 110px;
+  padding: 28px;
+  border: 1px solid #f0dfc9;
+  border-radius: 20px;
+  background: #fff2dc;
+  box-shadow: 0 5px 18px rgba(95, 57, 32, 0.06);
+}
+
+.cart-summary h2 {
+  margin: 0 0 18px;
+  color: #743e25;
+  font-family: "Fredoka", sans-serif;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.summary-row,
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid #ead8c1;
+  color: #795b49;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+}
+
+.summary-total {
+  margin-bottom: 20px;
+  color: #743e25;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.checkout-btn {
+  width: 100%;
+  min-height: 48px;
+  padding: 13px 18px;
+  border: 1px solid #a45d35;
+  border-radius: 999px;
+  background: #a45d35;
+  color: #fffaf4;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.checkout-btn:hover:not(:disabled) {
+  border-color: #743e25;
+  background: #743e25;
+}
+
+.checkout-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.continue-shopping {
+  display: block;
+  margin-top: 20px;
+  color: #795b49;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.continue-shopping:hover,
+.continue-shopping:focus-visible {
+  color: #743e25;
+  text-decoration: underline;
+}
+
+.cart-items-empty {
+  text-align: center;
+  padding: 48px 16px 30px;
+  color: #795b49;
+  font-family: "Inter", sans-serif;
+}
+
+.cart-items-empty h3 {
+  margin: 0 0 8px;
+  color: #743e25;
+  font-family: "Fredoka", sans-serif;
+  font-size: 25px;
+}
+
+.cart-items-empty p {
+  margin: 0 0 16px;
+  font-size: 14px;
+}
+
+.cart-items-empty a {
+  color: #a45d35;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.cart-items-empty a:hover,
+.cart-items-empty a:focus-visible {
+  color: #743e25;
+  text-decoration: underline;
+}
+
+.cart-remove:focus-visible,
+.quantity-control button:focus-visible,
+.checkout-btn:focus-visible,
+.continue-shopping:focus-visible,
+.cart-items-empty a:focus-visible {
+  outline: 2px solid #743e25;
+  outline-offset: 3px;
+}
+
+@media (max-width: 850px) {
+  .cart-items-container {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 550px) {
+  .cart-items-section {
+    padding: var(--site-section-space-compact) 18px;
+  }
+
+  .cart-items-left {
+    padding: 18px;
+  }
+
+  .cart-items-heading h2 {
+    font-size: 26px;
+  }
+
+  .cart-product {
+    grid-template-columns: 76px minmax(0, 1fr);
+    gap: 12px;
+    padding: 16px 0;
+  }
+
+  .cart-product-image {
+    width: 76px;
+    height: 76px;
+  }
+
+  .cart-product-details h3 {
+    font-size: 16px;
+  }
+
+  .cart-product-price {
+    margin-bottom: 10px;
+  }
+
+  .cart-line-total {
+    grid-column: 2;
+    justify-self: start;
+    margin-top: -3px;
+  }
+
+  .cart-summary {
+    padding: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .quantity-control button,
+  .checkout-btn {
+    transition: none;
+  }
+}

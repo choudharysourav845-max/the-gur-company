@@ -1,0 +1,40 @@
+.sub-header {
+    width: 100%;
+    overflow: hidden;
+    background: #FFECCA;
+    white-space: nowrap;
+}
+
+.sub-header-track {
+    display: flex;
+    width: max-content;
+    animation: infiniteSlide 25s linear infinite;
+}
+
+.sub-header-group {
+    display: flex;
+    flex-shrink: 0;
+}
+.sub-header-group span {
+    color: #AE683C;
+    padding: 15px 45px;
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+@keyframes infiniteSlide {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.sub-header:hover .sub-header-track {
+    animation-play-state: paused;
+}

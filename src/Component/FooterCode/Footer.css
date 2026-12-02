@@ -1,0 +1,148 @@
+.logo-img img {
+    width: 100%;
+}
+.logo-img {
+    width: 121px;
+    height: 121px;
+}
+p.logo {
+    font-family: Inter;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 23px;
+    letter-spacing: 0px;
+    color: #fff;
+    padding-left: 12px;
+    padding-top: 12px;
+}
+.footer-main {
+    background: #AE683C;
+    position: relative;
+}
+.footer-main::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url("/src/assets/Group (1).png");
+    opacity: 0.06;
+    z-index: -1;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+.soical-footer a:hover {
+    transform: translateY(-5px);
+    background: #FFE5B4;
+}
+.footer-main {
+    background: #AE683C;
+    position: relative;
+    z-index: 999;
+    padding: var(--site-section-space-compact) 0;
+}
+.footer-main .container-fluid {
+    padding-inline: clamp(32px, 5vw, 72px);
+}
+.footer-main .row {
+    row-gap: clamp(28px, 4vw, 36px);
+}
+.soical-footer a {
+    background: #fff;
+    color: #A9663C;
+    border-radius: 50%;
+    font-size: 18px;
+    text-align: center;
+    display: inline-flex;
+    width: 35px;
+    height: 35px;
+    justify-content: center;
+    align-items: center;
+    line-height: 30px;
+    margin: 0;
+    transition: all 0.3s ease;
+}
+.soical-footer {
+    display: flex;
+    gap: 10px;
+}
+h4.links-head {
+    font-family: Fredoka;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 23px;
+    letter-spacing: 0px;
+    COLOR: #FFF;
+    margin-bottom: 16px;
+}
+ul.footer-nav {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0 0;
+}
+ul.footer-nav a {
+    text-decoration: none;
+    font-family: Inter;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 23px;
+    letter-spacing: 0px;
+    color: #fff;
+    position: relative;
+    padding-bottom: 4px;
+    transition: 0.3s;
+}
+.footer-nav li {
+    margin-bottom: 12px;
+}
+.num {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+h4.num-head {
+    font-family: Inter;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 23px;
+    letter-spacing: 0px;
+    color: #fff;
+    flex: 1 1 0;
+    min-width: 0;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+.icon-head {
+    padding: 6px 12px 10px 12px;
+    border-radius: 50%;
+    background: #fff;
+    font-size: 18px;
+    text-align: center;
+    line-height: 26px;
+    color: #AB693F;
+}
+.num {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+ul.footer-nav a:after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 1px;
+    background: #FFE5B4;
+    transition: width 0.3s ease;
+}
+ul.footer-nav a:hover {
+    color: #FFE5B4;
+}
+ul.footer-nav a:hover:after {
+    width: 100%;
+}

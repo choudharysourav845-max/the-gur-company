@@ -1,0 +1,193 @@
+.recipe-section {
+    width: 100%;
+    padding: var(--site-section-space) 0;
+    background: #fff;
+    overflow: hidden;
+}
+
+/* Heading */
+.recipe-heading {
+    text-align: center;
+    margin: 0 auto 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.recipe-small-title {
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.4;
+    letter-spacing: 0px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #B87449;
+}
+.recipe-heading h2 {
+    font-family: Fredoka;
+    font-weight: 500;
+    font-size: clamp(38px, 5vw, 60px);
+    line-height: 1.05;
+    letter-spacing: -0.035em;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: capitalize;
+    margin: 20px 0px;
+    color: #AE683C;
+}
+.recipe-heading p {
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.7;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #686868;
+    max-width: 80%;
+    margin: 10px auto;
+}
+
+
+/* Explore Button */
+.btn-product1 a {
+    background: #B4663C;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 15px 24px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: 0.3s ease;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    text-decoration: none;
+}
+.btn-product1 a:hover {
+    background: #864522;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(120, 65, 30, 0.2);
+}
+.btn-product1{
+    width: 100%;
+    margin: 40px 0px;
+}
+
+/* Recipe Cards */
+
+.recipe-section .recipe-card {
+  width: 100%;
+  height: 400px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #eee;
+}
+
+/* Images stay visible */
+
+.recipe-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 1;
+  z-index: 1;
+}
+
+/* Hover image for recipe cards */
+
+.recipe-hover-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  z-index: 2;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+}
+
+.recipe-hover-img.show-hover-img {
+  opacity: 1;
+}
+
+/* Only first card has video */
+
+.recipe-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  z-index: 2;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+}
+
+.recipe-video.show-video {
+  opacity: 1;
+}
+
+/* Card Label */
+
+.recipe-label {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  padding: 18px 12px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  z-index: 3;
+  background: linear-gradient(
+    transparent,
+    rgba(0, 0, 0, 0.75)
+  );
+}
+
+/* Tablet */
+
+@media (max-width: 991px) {
+  .recipe-section {
+    padding: var(--site-section-space-compact) 20px;
+  }
+
+  .recipe-heading h2 {
+    font-size: 38px;
+  }
+
+  .recipe-section .recipe-card {
+    height: 260px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+  .recipe-section {
+    padding: var(--site-section-space-compact) 16px;
+  }
+
+  .recipe-heading {
+    margin-bottom: 30px;
+  }
+
+  .recipe-heading h2 {
+    font-size: 30px;
+  }
+
+  .recipe-heading p {
+    font-size: 14px;
+  }
+
+  .recipe-section .recipe-card {
+    height: 260px;
+  }
+}

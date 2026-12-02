@@ -1,0 +1,386 @@
+
+/* Main Section */
+
+.product-section {
+  width: 100%;
+  min-height: 730px;
+  background: #ffffff;
+  padding: var(--site-section-space) 0;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* Heading */
+
+.product-heading {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+}
+.product-heading h2 {
+    font-weight: 500;
+    font-size: clamp(38px, 5vw, 60px);
+    line-height: 1.05;
+    letter-spacing: -0.035em;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: capitalize;
+    color: #AE683C;
+    margin-bottom: 30px;
+}
+.product-heading p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.7;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #686868;
+}
+
+/* View All Button */
+
+.view-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  background: #b66a3e;
+  color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  padding: 8px 10px 8px 23px;
+  margin-top: 22px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.view-btn:hover {
+  background: #94502f;
+}
+
+.view-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  flex-shrink: 0;
+}
+
+.view-icon svg {
+  width: 23px;
+  height: 23px;
+  fill: none;
+  stroke: #b66a3e;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Product Slider */
+
+.product-slider {
+  width: 100vw;
+  height: 350px;
+  position: relative;
+  left: 50%;
+  margin-top: var(--site-section-space-compact);
+  transform: translateX(-50%);
+  overflow: hidden;
+}
+
+/* Product Cards */
+
+.product-card {
+  width: 240px;
+  height: 263px;
+
+  position: absolute;
+  left: calc(50% + var(--offset) * 250px);
+  top: 30px;
+
+  transform: translateX(-50%);
+
+  border-radius: 27px;
+  padding: 12px;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+
+  transition:
+    left 0.55s ease,
+    top 0.55s ease,
+    transform 0.55s ease,
+    background 0.4s ease;
+
+  z-index: 1;
+}
+
+/* Card Background */
+
+.product-card.dark {
+  background: #3e3e32;
+}
+
+.product-card.cream {
+  background: #e9dec5;
+}
+
+/* Center Active Card */
+
+.product-card.selected {
+  background: #b8754a;
+  top: 0;
+  z-index: 5;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.10);
+}
+
+.product-card:not(.selected) {
+  top: 55px;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+/* Top Arrow */
+
+.product-arrow {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+
+  width: 47px;
+  height: 47px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #f5f5f5;
+  color: #b66a3e;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  z-index: 3;
+}
+
+.product-arrow svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.product-card.selected .product-arrow {
+  background: #a9633b;
+  color: #ffffff;
+}
+
+/* Product Image */
+
+.product-image {
+  width: 100%;
+  height: 167px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.05);
+}
+
+/* Product Info */
+
+.product-info {
+  width: 100%;
+  min-height: 64px;
+
+  padding: 10px 12px;
+  box-sizing: border-box;
+
+  background: #f3f3f3;
+  border-radius: 17px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+}
+
+.product-card.selected .product-info {
+  background: #a9633b;
+}
+
+/* Product Text */
+
+.product-text {
+  min-width: 0;
+}
+
+.product-info h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #b66a3e;
+  margin: 0 0 5px;
+  white-space: nowrap;
+  font-family: "Inter", sans-serif;
+}
+
+.product-card.dark .product-info h3 {
+  color: #424235;
+}
+
+.product-card.selected .product-info h3 {
+  color: #ffffff;
+}
+
+.product-info p {
+  font-size: 13px;
+  color: #858b87;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.product-card.selected .product-info p {
+  color: #e8cbb9;
+}
+
+/* Heart Button */
+
+.heart-btn {
+  background: transparent;
+  border: none;
+  font-family: Arial, sans-serif;
+  font-size: 25px;
+  line-height: 1;
+  color: #333333;
+  cursor: pointer;
+  flex-shrink: 0;
+  padding: 0;
+}
+
+.product-card.selected .heart-btn {
+  color: #ffffff;
+}
+
+.heart-btn.liked {
+  color: #e34d4d;
+}
+
+/* Bottom Controls */
+
+.slider-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 11px;
+  margin-top: 0;
+}
+
+.slider-controls button,
+.slider-controls span {
+  width: 47px;
+  height: 47px;
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slider-controls button {
+  border: none;
+  background: #f1f1f1;
+  color: #b66a3e;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.slider-controls button:hover {
+  background: #e9dec5;
+}
+
+.slider-controls button svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.slider-controls span {
+  background: #b66a3e;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+
+  .product-heading h2 {
+    font-size: 38px;
+  }
+
+  .product-card {
+    width: 200px;
+    left: calc(50% + var(--offset) * 215px);
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .product-section {
+    min-height: 650px;
+  }
+
+  .product-heading h2 {
+    font-size: 32px;
+    letter-spacing: -1px;
+  }
+
+  .product-heading p {
+    font-size: 14px;
+  }
+
+  .product-card {
+    width: min(72vw, 225px);
+    left: calc(50% + var(--offset) * 245px);
+  }
+
+  .product-card:nth-child(1),
+  .product-card:nth-child(5) {
+    display: none;
+  }
+
+  .product-card:not(.selected) .product-arrow,
+  .product-card:not(.selected) .product-info {
+    display: none;
+  }
+
+}

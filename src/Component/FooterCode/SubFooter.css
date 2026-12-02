@@ -1,0 +1,20 @@
+.sub-footer span {
+    font-family: Inter;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 45px;
+    letter-spacing: 0px;
+    color: #AE683C;
+}
+.sub-footer {
+    text-align: center;
+}
+.sub-footer span a {
+    font-family: Inter;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 45px;
+    letter-spacing: 0px;
+    color: #AE683C;
+    text-decoration: none;
+}

@@ -1,0 +1,155 @@
+
+.account-settings {
+  background: #fffaf2;
+  padding: var(--site-section-space-compact) var(--site-content-gutter) var(--site-section-space);
+  font-family: "Inter", sans-serif;
+}
+
+.account-settings-container {
+  max-width: 1120px;
+  margin: auto;
+}
+
+.account-settings-heading {
+  margin-bottom: 36px;
+  text-align: center;
+}
+
+.account-settings-heading span {
+  color: #a45d35;
+  font-size: 16px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.account-settings-heading h2 {
+  font-size: 45px;
+  color: #743e25;
+  margin: 12px 0;
+}
+
+.settings-card {
+  background: #fff;
+  border: 1px solid #eee1d4;
+  border-radius: 16px;
+  padding: 8px 28px;
+  box-shadow: 0 8px 25px rgba(90, 49, 27, 0.06);
+}
+
+.settings-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 22px 12px;
+  width: 100%;
+  text-align: left;
+  border-radius: 10px;
+  transition: background-color 0.25s ease;
+}
+
+.settings-icon {
+  width: 54px;
+  height: 54px;
+  flex-shrink: 0;
+  background: #f6e5d1;
+  color: #8b4e30;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.settings-content {
+  flex: 1;
+}
+
+.settings-content h4 {
+  color: #743e25;
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+
+.settings-content p {
+  color: #927b69;
+  margin: 0;
+  font-size: 16px;
+}
+
+.settings-arrow {
+  color: #a45d35;
+  font-size: 15px;
+  transition: transform 0.25s ease;
+}
+
+.settings-divider {
+  border-top: 1px solid #eee3d7;
+  margin: 0 12px;
+}
+
+.logout-item {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+}
+
+.settings-item:hover {
+  background: #fffaf2;
+}
+
+.settings-item:hover .settings-arrow {
+  transform: translateX(4px);
+}
+
+.logout-item:focus-visible {
+  outline: 2px solid #a45d35;
+  outline-offset: 2px;
+}
+
+.logout-icon {
+  background: #f9e8e3;
+  color: #b65c45;
+}
+
+.logout-item h4 {
+  color: #b65c45;
+}
+
+.logout-item:hover {
+  background: #fff7f4;
+}
+
+@media (max-width: 600px) {
+  .account-settings {
+    padding: var(--site-section-space-compact) 18px;
+  }
+
+  .account-settings-heading h2 {
+    font-size: 34px;
+  }
+
+  .settings-card {
+    padding: 6px 12px;
+  }
+
+  .settings-item {
+    gap: 14px;
+    padding: 18px 8px;
+  }
+
+  .settings-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .settings-content p {
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .settings-item,
+  .settings-arrow {
+    transition: none;
+  }
+}

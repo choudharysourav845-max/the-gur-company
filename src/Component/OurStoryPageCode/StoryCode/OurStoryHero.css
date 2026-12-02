@@ -1,0 +1,111 @@
+
+.our-story-hero {
+  width: 100%;
+  min-height: 550px;
+  background-image:
+    linear-gradient(
+      rgba(42, 22, 10, 0.45),
+      rgba(42, 22, 10, 0.45)
+    ),
+    url("../../../assets/story-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.our-story-hero-content {
+  padding: 30px 20px;
+  color: #fff;
+}
+
+.our-story-hero-content span {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.our-story-hero-content h1 {
+  font-size: 80px;
+  font-weight: 700;
+  margin: 15px 0;
+}
+
+.our-story-hero-content p {
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+}
+
+.story-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 30px;
+  padding: 14px 24px;
+  border: 1px solid #f4d49b;
+  border-radius: 6px;
+  background: #f4d49b;
+  color: #743e25;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.story-cta svg {
+  transition: transform 0.3s ease;
+}
+
+.story-cta:hover,
+.story-cta:focus-visible {
+  background: #fffaf2;
+  box-shadow: 0 8px 20px rgba(20, 10, 4, 0.2);
+  color: #743e25;
+  transform: translateY(-2px);
+}
+
+.story-cta:hover svg,
+.story-cta:focus-visible svg {
+  transform: translateX(4px);
+}
+
+.story-line {
+  width: 65px;
+  height: 3px;
+  background: #f4d49b;
+  margin: 25px auto 0;
+  border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+  .our-story-hero {
+    min-height: 400px;
+  }
+
+  .our-story-hero-content h1 {
+    font-size: 48px;
+  }
+
+  .our-story-hero-content p {
+    font-size: 15px;
+  }
+
+  .our-story-hero-content span {
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .story-cta,
+  .story-cta svg {
+    transition: none;
+  }
+}

@@ -1,0 +1,47 @@
+
+.reviews-page {
+  width: 100%;
+}
+
+.review-hero {
+  background: #f7e8d5;
+  padding: var(--site-section-space) 20px;
+  text-align: center;
+}
+
+.review-subtitle {
+  color: #a45d35;
+  font-size: 16px;
+  letter-spacing: 3px;
+  font-weight: 700;
+  font-family: "Inter", sans-serif;
+}
+
+.review-hero h1 {
+  color: #743e25;
+  font-size: 80px;
+  margin: 15px 0;
+}
+
+.review-hero p {
+  color: #795b49;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.review-stars {
+  color: #d69a3b;
+  font-size: 25px;
+  letter-spacing: 5px;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .review-hero {
+    padding: var(--site-section-space-compact) 18px;
+  }
+
+  .review-hero h1 {
+    font-size: 34px;
+  }
+}
