@@ -2,33 +2,42 @@
 import React from "react";
 import "./productrecipe.css";
 
+import recipe1 from "../../assets/recipe-1.jpg";
+import recipe2 from "../../assets/recipe-2.jpg";
+import recipe3 from "../../assets/recipe-3.jpg";
+import recipe4 from "../../assets/recipe-4.jpg";
+
 const recipes = [
   {
-    image: "/src/assets/recipe-1.jpg",
+    image: recipe1,
     category: "TRADITIONAL SWEET",
     title: "Gur Til Ladoo",
-    description: "A delicious traditional treat made with jaggery and sesame seeds.",
+    description:
+      "A delicious traditional treat made with jaggery and sesame seeds.",
     time: "20 Minutes"
   },
   {
-    image: "/src/assets/recipe-2.jpg",
+    image: recipe2,
     category: "DESSERT",
     title: "Jaggery Kheer",
-    description: "A creamy and delicious dessert with the goodness of jaggery.",
+    description:
+      "A creamy and delicious dessert with the goodness of jaggery.",
     time: "30 Minutes"
   },
   {
-    image: "/src/assets/recipe-3.jpg",
+    image: recipe3,
     category: "SWEET TREATS",
     title: "Gur Coconut Barfi",
-    description: "A delightful combination of coconut and natural sweetness.",
+    description:
+      "A delightful combination of coconut and natural sweetness.",
     time: "25 Minutes"
   },
   {
-    image: "/src/assets/recipe-4.jpg",
+    image: recipe4,
     category: "BREAKFAST",
     title: "Jaggery Pancakes",
-    description: "Soft and fluffy pancakes with a touch of natural sweetness.",
+    description:
+      "Soft and fluffy pancakes with a touch of natural sweetness.",
     time: "15 Minutes"
   }
 ];
@@ -52,7 +61,10 @@ const FeaturedRecipes = () => {
             <div className="recipe-card" key={index}>
 
               <div className="recipe-card-image">
-                <img src={recipe.image} alt={recipe.title} />
+                <img
+                  src={recipe.image}
+                  alt={recipe.title}
+                />
               </div>
 
               <div className="recipe-card-content">
@@ -66,7 +78,9 @@ const FeaturedRecipes = () => {
 
                 <div className="recipe-card-bottom">
                   <span>⏱ {recipe.time}</span>
-                  <button type="button">View Recipe →</button>
+                  <button type="button">
+                    View Recipe →
+                  </button>
                 </div>
               </div>
 
