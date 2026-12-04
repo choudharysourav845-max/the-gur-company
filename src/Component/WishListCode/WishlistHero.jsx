@@ -1,28 +1,39 @@
+
 import React from "react";
-import { Link } from "react-router-dom";
-import { FaHeart } from "react-icons/fa";
+import wishlistBag from "../../assets/wishlist-bag.png";
 import "./WishlistHero.css";
 
-const WishlistHero = () => {
+const Wishlist = () => {
   return (
     <section className="wishlist-hero">
-      <div className="wishlist-hero-container">
-        <div className="wishlist-hero-content">
-          <span>THE GUR COMPANY</span>
+      <div className="wishlist-container">
+
+        <div className="wishlist-content">
+          <span className="wishlist-tag">THE GUR COMPANY</span>
+
           <h1>My Wishlist</h1>
-          <p>Your favourite natural goodness, all saved in one place.</p>
+
+          <p>
+            Your favourite natural goodness, all saved in one place.
+          </p>
+
           <div className="wishlist-breadcrumb">
-            <Link to="/">Home</Link>
-            <span aria-hidden="true">/</span>
-            <span aria-current="page">Wishlist</span>
+            <a href="/">Home</a>
+            <span>/</span>
+            <span>Wishlist</span>
           </div>
         </div>
-        <div className="wishlist-hero-mark" aria-hidden="true">
-          <FaHeart />
+
+        <div className="wishlist-image">
+          <img
+            src={wishlistBag}
+            alt="Wishlist Shopping Bag"
+          />
         </div>
+
       </div>
     </section>
   );
 };
 
-export default WishlistHero;
+export default Wishlist;

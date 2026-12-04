@@ -1,17 +1,24 @@
 
 import React, { useState } from "react";
+import { Link } from "react-router-dom";
 import "./ProductSlider.css";
 
 // Product Images
 import syrup from "../../assets/syrup.png";
 import powder from "../../assets/powder.png";
 import cubes from "../../assets/cubes.png";
+import syrupImage from "../../assets/syrup.png";
+import powderImage from "../../assets/powder.png";
+import cubesImage from "../../assets/cubes.png";
+import { useCart } from "../../context/CartContext";
 
 // Products
 const products = [
   {
     id: 1,
     name: "Golden Jaggery Syrup",
+    price: 299,
+    imagePath: syrupImage,
     role: "Business Program",
     image: syrup,
     theme: "dark",
@@ -19,6 +26,8 @@ const products = [
   {
     id: 2,
     name: "Organic Jaggery Powder",
+    price: 199,
+    imagePath: powderImage,
     role: "Lead Nutrition Specialist",
     image: powder,
     theme: "cream",
@@ -26,6 +35,8 @@ const products = [
   {
     id: 3,
     name: "Classic Jaggery Cubes",
+    price: 249,
+    imagePath: cubesImage,
     role: "Head Culinary Designer",
     image: cubes,
     theme: "cream",
@@ -35,6 +46,7 @@ const products = [
 function ProductSection() {
   const [active, setActive] = useState(1);
   const [favorites, setFavorites] = useState([]);
+  const { addItem } = useCart();
 
   // Next Slide
   const nextSlide = () => {
@@ -80,7 +92,7 @@ function ProductSection() {
         </p>
 
         {/* View All Button */}
-        <button className="view-btn">
+        <Link className="view-btn" to="/shop">
           View All Products
 
           <span className="view-icon">
@@ -88,7 +100,7 @@ function ProductSection() {
               <path d="M7 17L17 7M7 7H17V17" />
             </svg>
           </span>
-        </button>
+        </Link>
 
       </div>
 
@@ -146,6 +158,23 @@ function ProductSection() {
                   <h3>{product.name}</h3>
                   <p>{product.role}</p>
                 </div>
+
+                {selected && (
+                  <button
+                    type="button"
+                    className="product-cart-btn"
+                    onClick={() =>
+                      addItem({
+                        id: `slider-${product.id}`,
+                        name: product.name,
+                        price: product.price,
+                        image: product.imagePath,
+                      })
+                    }
+                  >
+                    Add to Cart
+                  </button>
+                )}
 
                 {/* Heart Icon */}
                 <button

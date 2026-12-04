@@ -1,0 +1,216 @@
+.gift-collections {
+  padding: var(--site-section-space) var(--site-content-gutter);
+  background: #fffaf4;
+}
+
+.gift-collection-heading {
+  max-width: 680px;
+  margin: 0 auto 44px;
+  text-align: center;
+}
+
+.gift-collection-heading > span {
+  color: #a9663c;
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+
+.gift-collection-heading h2 {
+  margin: 12px 0;
+  color: #392719;
+  font-family: "Fredoka", sans-serif;
+  font-size: clamp(32px, 4vw, 44px);
+  line-height: 1.15;
+}
+
+.gift-collection-heading p {
+  max-width: 570px;
+  margin: 0 auto;
+  color: #76695d;
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.gift-collection-grid {
+  display: grid;
+  max-width: 1200px;
+  margin: 0 auto;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.gift-collection-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #eadbca;
+  border-radius: 22px;
+  background: #fffdf9;
+  box-shadow: 0 7px 22px rgba(95, 57, 32, 0.07);
+  transition:
+    transform 240ms ease,
+    box-shadow 240ms ease,
+    border-color 240ms ease;
+}
+
+.gift-collection-card:hover {
+  transform: translateY(-5px);
+  border-color: #d7b99d;
+  box-shadow: 0 16px 32px rgba(95, 57, 32, 0.13);
+}
+
+.gift-collection-image {
+  position: relative;
+  height: 280px;
+  overflow: hidden;
+  background: #f7ead9;
+}
+
+.gift-collection-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 350ms ease;
+}
+
+.gift-collection-card:hover .gift-collection-image img {
+  transform: scale(1.045);
+}
+
+.gift-collection-image span {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  padding: 8px 12px;
+  border: 1px solid rgba(255, 250, 244, 0.32);
+  border-radius: 999px;
+  background: rgba(57, 39, 25, 0.78);
+  color: #fffaf4;
+  font-family: "Inter", sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.gift-collection-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 22px;
+  text-align: center;
+}
+
+.gift-collection-info h3 {
+  margin: 0 0 8px;
+  color: #392719;
+  font-family: "Fredoka", sans-serif;
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.gift-collection-info p {
+  flex: 1;
+  min-height: 48px;
+  margin: 0;
+  color: #76695d;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.gift-collection-info .gift-collection-link {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+  padding: 11px 20px;
+  border: 1px solid #ae683c;
+  border-radius: 999px;
+  background: #ae683c;
+  color: #fffaf4;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    transform 180ms ease;
+}
+
+.gift-collection-info .gift-collection-link svg {
+  font-size: 14px;
+  transition: transform 180ms ease;
+}
+
+.gift-collection-info .gift-collection-link:hover {
+  transform: translateY(-1px);
+  border-color: #8a4f31;
+  background: #8a4f31;
+  color: #fffaf4;
+}
+
+.gift-collection-info .gift-collection-link:hover svg {
+  transform: rotate(-8deg) scale(1.08);
+}
+
+.gift-collection-info .gift-collection-link:focus-visible {
+  outline: 2px solid #8a4f31;
+  outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  .gift-collection-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .gift-collections {
+    padding: var(--site-section-space-compact) 18px;
+  }
+
+  .gift-collection-heading {
+    margin-bottom: 32px;
+  }
+
+  .gift-collection-heading p {
+    font-size: 14px;
+  }
+
+  .gift-collection-grid {
+    max-width: 420px;
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .gift-collection-image {
+    height: 270px;
+  }
+
+  .gift-collection-info {
+    padding: 20px;
+  }
+
+  .gift-collection-info h3 {
+    font-size: 21px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gift-collection-card,
+  .gift-collection-image img,
+  .gift-collection-info .gift-collection-link,
+  .gift-collection-info .gift-collection-link svg {
+    transition: none;
+  }
+}

@@ -1,4 +1,5 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
+import { useEffect } from "react";
 import SubHeader from "./Component/HeaderCode/SubHeader"
 
 import Header from "./Component/HeaderCode/Header";
@@ -16,10 +17,33 @@ import OurStoryPage from "./Pages/OurStory";
 import BlogPage from "./Pages/Blog";
 import WishListPage from "./Pages/WishList";
 import CartPage from "./Pages/Cart";
+import FAQPage from "./Pages/FAQ";
+import ShopPage from "./Pages/Shop";
+import GiftSetsPage from "./Pages/Giftsset";
+import PrivacyPolicyPage from "./Pages/Privacy&Policy";
+import TermsAndConditionsPage from "./Pages/Term&Condition";
+import CheckoutPage from "./Pages/Checkout";
+
+function ScrollToHash() {
+  const { hash, pathname } = useLocation();
+
+  useEffect(() => {
+    if (!hash) {
+      window.scrollTo(0, 0);
+      return;
+    }
+
+    const target = document.getElementById(decodeURIComponent(hash.slice(1)));
+    target?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }, [hash, pathname]);
+
+  return null;
+}
 
 function App() {
   return (
     <BrowserRouter>
+      <ScrollToHash />
       <SubHeader />
       <Header />
 
@@ -36,6 +60,12 @@ function App() {
         <Route path="/blogs" element={<BlogPage />} />
         <Route path="/wishlist" element={<WishListPage />} />
         <Route path="/cart" element={<CartPage />} />
+        <Route path="/checkout" element={<CheckoutPage />} />
+        <Route path="/faq" element={<FAQPage />} />
+        <Route path="/shop" element={<ShopPage />} />
+        <Route path="/gift-sets" element={<GiftSetsPage />} />
+        <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+        <Route path="/terms-and-conditions" element={<TermsAndConditionsPage />} />
       </Routes>
 
       <Footer />

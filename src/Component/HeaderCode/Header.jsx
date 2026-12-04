@@ -7,10 +7,12 @@ import { FaBagShopping } from "react-icons/fa6";
 import { FaUser } from "react-icons/fa";
 import { FaChevronDown, FaBars, FaTimes } from "react-icons/fa";
 import { useState } from "react";
+import { useCart } from "../../context/CartContext";
 
 function Header() {
   const [openDropdown, setOpenDropdown] = useState(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const { itemCount } = useCart();
 
   const handleDropdownMouseEnter = (index) => {
     if (window.matchMedia("(min-width: 1101px)").matches) {
@@ -148,7 +150,12 @@ function Header() {
                                         <h5>Wishlist</h5></a>
                                     </div>
                                     <div className="social-icon">
-                                        <a href="/cart"><span><FaBagShopping /></span>
+                                        <a href="/cart"><span className="cart-icon-with-count">
+                                            <FaBagShopping />
+                                            {itemCount > 0 && (
+                                              <b className="cart-count">{itemCount}</b>
+                                            )}
+                                        </span>
                                         <h5>Cart</h5></a>
                                     </div>
                                     <div className="social-icon">

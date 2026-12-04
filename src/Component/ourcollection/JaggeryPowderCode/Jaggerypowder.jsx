@@ -2,8 +2,18 @@
 import React from "react";
 import jaggeryPowderImage from "../../../assets/Jagger-powder-bg.jpg";
 import "./JaggeryPowder.css";
+import powderImage from "../../../assets/Jaggery-powder.jpg";
+import { useCart } from "../../../context/CartContext";
 
 const JaggeryPowderHero = () => {
+  const { addItem } = useCart();
+  const product = {
+    id: "jaggery-powder",
+    name: "Pure Jaggery Powder",
+    price: 199,
+    image: powderImage,
+  };
+
   return (
     <section className="jaggery-powder-hero">
       <div className="jaggery-powder-container">
@@ -25,7 +35,12 @@ const JaggeryPowderHero = () => {
           </p>
 
           <div className="jaggery-powder-buttons">
-            <button>Shop Now <span>→</span></button>
+            <button
+              type="button"
+              onClick={() => addItem(product)}
+            >
+              Add to Cart <span>→</span>
+            </button>
           </div>
 
           <div className="jaggery-powder-breadcrumb">

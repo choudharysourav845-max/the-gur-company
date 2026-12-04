@@ -1,37 +1,16 @@
 
-import React, { useState } from "react";
+import React from "react";
 import { Link } from "react-router-dom";
 import "./WishlistProducts.css";
-import powderImage from "../../assets/Jaggery-powder.jpg";
-import cubesImage from "../../assets/Jaggery-cubes.jpg";
-import blockImage from "../../assets/Jaggery-block.jpg";
-
-const initialProducts = [
-  {
-    id: 1,
-    name: "Pure Jaggery Powder",
-    price: 199,
-    image: powderImage,
-  },
-  {
-    id: 2,
-    name: "Organic Jaggery Cubes",
-    price: 249,
-    image: cubesImage,
-  },
-  {
-    id: 3,
-    name: "Natural Jaggery Block",
-    price: 149,
-    image: blockImage,
-  },
-];
+import { useCart } from "../../context/CartContext";
+import { useWishlist } from "../../context/WishlistContext";
 
 const WishlistProducts = () => {
-  const [products, setProducts] = useState(initialProducts);
+  const { items: products, removeItem } = useWishlist();
+  const { addItem } = useCart();
 
   const removeProduct = (id) => {
-    setProducts(products.filter((item) => item.id !== id));
+    removeItem(id);
   };
 
   return (
@@ -64,7 +43,11 @@ const WishlistProducts = () => {
                   <h3>{product.name}</h3>
                   <p>₹{product.price}</p>
 
-                  <button className="wishlist-cart-btn" type="button">
+                  <button
+                    className="wishlist-cart-btn"
+                    type="button"
+                    onClick={() => addItem(product)}
+                  >
                     Add to Cart
                   </button>
                 </div>
@@ -76,7 +59,7 @@ const WishlistProducts = () => {
             <span>♡</span>
             <h3>Your Wishlist is Empty</h3>
             <p>Save your favourite products and find them here.</p>
-            <Link to="/jaggery-powder">Explore Products</Link>
+            <Link to="/shop">Explore Products</Link>
           </div>
         )}
       </div>

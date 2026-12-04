@@ -1,8 +1,18 @@
 import { FaArrowRight, FaLeaf } from "react-icons/fa6";
 import blockImage from "../../../assets/block-bg.png";
 import "./JaggerBlock.css";
+import blockImageProduct from "../../../assets/Jaggery-block.jpg";
+import { useCart } from "../../../context/CartContext";
 
 function BlockHero() {
+  const { addItem } = useCart();
+  const product = {
+    id: "jaggery-block",
+    name: "Natural Jaggery Block",
+    price: 149,
+    image: blockImageProduct,
+  };
+
   return (
     <section className="block-hero">
       <img className="block-hero-image" src={blockImage} alt="" aria-hidden="true" />
@@ -27,10 +37,14 @@ function BlockHero() {
             Perfect for everyday cooking, desserts, and your favourite recipes.
           </p>
 
-          <a className="block-hero-button" href="/jaggery-block">
-            Shop Now
+          <button
+            type="button"
+            className="block-hero-button"
+            onClick={() => addItem(product)}
+          >
+            Add to Cart
             <FaArrowRight aria-hidden="true" />
-          </a>
+          </button>
         </div>
       </div>
     </section>

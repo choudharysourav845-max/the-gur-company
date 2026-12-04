@@ -34,7 +34,7 @@ const benefits = [
 
 function WhyChoose() {
   return (
-    <section className="why-choose-section">
+    <section className="why-choose-section" id="why-choose-us">
 
       <div className="why-choose-container">
 
@@ -45,7 +45,7 @@ function WhyChoose() {
 
           <div className="heading-content">
             <span>OUR GOODNESS</span>
-            <h2>Why Choose Our Jaggery Powder?</h2>
+            <h2>Why Choose Us?</h2>
             <p>Goodness in every spoon</p>
           </div>
 

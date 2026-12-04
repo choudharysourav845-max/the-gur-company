@@ -3,8 +3,18 @@ import React from "react";
 import "./HeroSection.css";
 
 import syrupProductImage from "../../../assets/right-bg.png";
+import syrupImage from "../../../assets/syrup.png";
+import { useCart } from "../../../context/CartContext";
 
 function JaggerySyrupHero() {
+  const { addItem } = useCart();
+  const product = {
+    id: "jaggery-syrup",
+    name: "Golden Jaggery Syrup",
+    price: 299,
+    image: syrupImage,
+  };
+
   return (
     <section className="syrup-hero">
       <div className="syrup-hero-glow" aria-hidden="true" />
@@ -30,10 +40,14 @@ function JaggerySyrupHero() {
             favourite drinks, desserts and everyday recipes.
           </p>
 
-          <a href="#" className="syrup-shop-btn">
-            Shop Now
+          <button
+            type="button"
+            className="syrup-shop-btn"
+            onClick={() => addItem(product)}
+          >
+            Add to Cart
             <span>→</span>
-          </a>
+          </button>
 
         </div>
 

@@ -5,8 +5,18 @@ import { CgMenuRight } from "react-icons/cg";
 
 import Product from "../../assets/product-img.jpg";
 import BannerImage from "../../assets/Banner Image.png";
+import { useCart } from "../../context/CartContext";
+import cubesImage from "../../assets/Jaggery-cubes.jpg";
+import powderImage from "../../assets/Jaggery-powder.jpg";
 
 function BannerSection() {
+    const { addItem } = useCart();
+
+    const highlightProducts = [
+        { id: "jaggery-cubes-banner", name: "Classic Jaggery Cubes", price: 249, image: cubesImage },
+        { id: "jaggery-powder-banner", name: "Classic Jaggery Powder", price: 199, image: powderImage },
+    ];
+
     return (
         <div className="banner-section">
             <div className="container-fluid">
@@ -49,7 +59,7 @@ function BannerSection() {
                                 <div className="detail">
                                     <p>Hand-cut cubes perfect for your daily chai ritual</p>
                                     <div className="btn-product">
-                                        <a href="#">Add to Cart <FaBagShopping /></a>
+                                    <button type="button" onClick={() => addItem(highlightProducts[0])}>Add to Cart <FaBagShopping /></button>
                                     </div>
                                 </div>
                                 <div className="image-product">
@@ -63,7 +73,7 @@ function BannerSection() {
                                 <div className="detail">
                                     <p>Hand-cut cubes perfect for your daily chai ritual</p>
                                     <div className="btn-product">
-                                        <a href="#">Add to Cart <FaBagShopping /></a>
+                                    <button type="button" onClick={() => addItem(highlightProducts[1])}>Add to Cart <FaBagShopping /></button>
                                     </div>
                                 </div>
                                 <div className="image-product">

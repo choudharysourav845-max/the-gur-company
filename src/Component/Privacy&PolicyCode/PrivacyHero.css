@@ -1,0 +1,83 @@
+.privacy-hero {
+  box-sizing: border-box;
+  min-height: 380px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 56px 20px;
+
+  background:
+    linear-gradient(rgba(35, 20, 12, 0.62), rgba(35, 20, 12, 0.62)),
+    url("../../assets/Privacy-hero.jpg") center 48% / cover no-repeat;
+}
+
+.privacy-hero-content {
+  max-width: 760px;
+  color: #fffaf4;
+}
+
+.privacy-hero-content > span {
+  display: block;
+  margin-bottom: 18px;
+  color: #f3c58b;
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  font-weight: 700;
+}
+
+.privacy-hero-content h1 {
+  margin: 0 0 14px;
+  color: #fffaf4;
+  font-family: "Fredoka", sans-serif;
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.15;
+}
+
+.privacy-hero-content p {
+  max-width: 600px;
+  margin: 0 auto;
+  color: rgba(255, 250, 244, 0.9);
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.privacy-breadcrumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 22px;
+  color: rgba(255, 250, 244, 0.8);
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+}
+
+.privacy-breadcrumb a {
+  color: #fffaf4;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.privacy-breadcrumb a:hover {
+  color: #f3c58b;
+}
+
+@media (max-width: 600px) {
+  .privacy-hero {
+    min-height: 320px;
+    background-position: 58% center;
+  }
+
+  .privacy-hero-content p {
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .privacy-breadcrumb a {
+    transition: none;
+  }
+}

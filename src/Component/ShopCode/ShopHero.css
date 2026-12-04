@@ -1,0 +1,82 @@
+
+.shop-hero {
+  position: relative;
+  box-sizing: border-box;
+  min-height: clamp(480px, 42vw, 500px);
+  background:
+    linear-gradient(90deg, rgba(43, 26, 16, 0.76), rgba(43, 26, 16, 0.42)),
+    url("../../assets/HeroProduct-bg.jpg") center 52% / cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 56px 20px;
+}
+
+.shop-hero-content {
+  max-width: 760px;
+}
+
+.shop-hero-content > span {
+  display: block;
+  color: #f3c58b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  margin-bottom: 24px;
+}
+
+.shop-hero h1 {
+  font-family: "Fredoka", sans-serif;
+  font-size: clamp(40px, 6vw, 68px);
+  color: #fffaf4;
+  margin: 0 0 16px;
+  line-height: 1.15;
+  text-shadow: 0 3px 18px rgba(0, 0, 0, 0.22);
+}
+
+.shop-hero p {
+  max-width: 500px;
+  margin: 0 auto 25px;
+  color: rgba(255, 250, 244, 0.9);
+  font-size: 16px;
+  line-height: 1.65;
+  text-wrap: balance;
+}
+
+.shop-breadcrumb {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: rgba(255, 250, 244, 0.78);
+}
+
+.shop-breadcrumb a {
+  color: #fffaf4;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.shop-breadcrumb a:hover {
+  color: #f3c58b;
+}
+
+@media (max-width: 768px) {
+  .shop-hero {
+    min-height: 340px;
+    padding: 56px 20px;
+    background-position: 58% center;
+  }
+
+  .shop-hero p {
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shop-breadcrumb a {
+    transition: none;
+  }
+}

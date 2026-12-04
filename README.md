@@ -14,3 +14,13 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the Oxlint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+
+## Checkout setup
+
+Checkout uses the Express API in `backend/` for the live product catalog,
+inventory checks, customer accounts, and order creation. Follow
+`backend/README.md` to configure the API, then create a frontend `.env.local`
+with `VITE_API_BASE_URL=http://localhost:5000/api` for local development.
+Products seeded by the API start with zero inventory; set real stock before
+accepting orders. Razorpay is restricted to test-mode keys, and coupon codes
+are disabled unless configured on the backend.

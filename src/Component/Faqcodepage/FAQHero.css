@@ -1,0 +1,74 @@
+
+.faq-hero {
+  width: 100%;
+  min-height: 340px;
+  background:
+    radial-gradient(ellipse at 82% 18%, rgba(174, 104, 60, 0.12), transparent 34%),
+    #f7ead9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.faq-hero-content {
+  max-width: 800px;
+}
+
+.faq-hero-subtitle {
+  color: #a47743;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  display: block;
+  margin-bottom: 18px;
+}
+
+.faq-hero h1 {
+  font-size: clamp(36px, 5vw, 56px);
+  font-weight: 600;
+  color: #392719;
+  margin: 0 0 15px;
+  line-height: 1.15;
+}
+
+.faq-hero p {
+  font-family: "Roboto", sans-serif;
+  color: #76695d;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.faq-breadcrumb {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  font-size: 13px;
+  color: #8b7055;
+}
+
+.faq-breadcrumb a {
+  color: #392719;
+  text-decoration: none;
+}
+
+.faq-breadcrumb a:hover {
+  color: #a47743;
+}
+
+@media (max-width: 768px) {
+  .faq-hero {
+    min-height: 280px;
+    padding: 55px 20px;
+  }
+
+  .faq-hero h1 {
+    font-size: 34px;
+  }
+
+  .faq-hero p {
+    font-size: 14px;
+  }
+}

@@ -1,51 +1,11 @@
 
-import React, { useState } from "react";
+import React from "react";
 import { Link } from "react-router-dom";
 import "./CartItems.css";
-import powderImage from "../../assets/Jaggery-powder.jpg";
-import cubesImage from "../../assets/Jaggery-cubes.jpg";
-import blockImage from "../../assets/Jaggery-block.jpg";
-
-const initialItems = [
-  {
-    id: 1,
-    name: "Pure Jaggery Powder",
-    price: 199,
-    image: powderImage,
-    quantity: 1,
-  },
-  {
-    id: 2,
-    name: "Organic Jaggery Cubes",
-    price: 249,
-    image: cubesImage,
-    quantity: 1,
-  },
-  {
-    id: 3,
-    name: "Natural Jaggery Block",
-    price: 149,
-    image: blockImage,
-    quantity: 1,
-  },
-];
+import { useCart } from "../../context/CartContext";
 
 const CartItems = () => {
-  const [items, setItems] = useState(initialItems);
-
-  const updateQuantity = (id, amount) => {
-    setItems((prev) =>
-      prev.map((item) =>
-        item.id === id
-          ? { ...item, quantity: Math.max(1, item.quantity + amount) }
-          : item
-      )
-    );
-  };
-
-  const removeItem = (id) => {
-    setItems((prev) => prev.filter((item) => item.id !== id));
-  };
+  const { items, updateQuantity, removeItem } = useCart();
 
   const subtotal = items.reduce(
     (total, item) => total + item.price * item.quantity,
@@ -135,9 +95,15 @@ const CartItems = () => {
             <strong>₹{subtotal}</strong>
           </div>
 
-          <button className="checkout-btn" disabled={!items.length}>
-            Proceed to Checkout
-          </button>
+          {items.length > 0 ? (
+            <Link to="/checkout" className="checkout-btn">
+              Proceed to Checkout
+            </Link>
+          ) : (
+            <button className="checkout-btn" disabled>
+              Proceed to Checkout
+            </button>
+          )}
 
           <Link to="/jaggery-powder" className="continue-shopping">
             ← Continue Shopping

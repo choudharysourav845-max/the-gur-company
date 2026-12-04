@@ -1,5 +1,6 @@
 
 .why-choose-section {
+    scroll-margin-top: 100px;
     width: 100%;
     padding: var(--site-section-space) var(--site-content-gutter);
     background: #fff1d9;

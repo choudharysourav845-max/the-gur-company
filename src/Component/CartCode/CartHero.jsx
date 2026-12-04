@@ -1,7 +1,7 @@
 
 import React from "react";
 import { Link } from "react-router-dom";
-import { FaBagShopping } from "react-icons/fa6";
+import cartImage from "../../assets/cart-img.png";
 import "./CartHero.css";
 
 const CartHero = () => {
@@ -18,8 +18,8 @@ const CartHero = () => {
             <span aria-current="page">Shopping Cart</span>
           </div>
         </div>
-        <div className="cart-hero-mark" aria-hidden="true">
-          <FaBagShopping />
+        <div className="cart-hero-image" aria-hidden="true">
+          <img src={cartImage} alt="" />
         </div>
       </div>
     </section>

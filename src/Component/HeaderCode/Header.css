@@ -270,6 +270,27 @@ ul.nav-header li {
     transition: all 0.3s ease;
 }
 
+.cart-icon-with-count {
+    position: relative;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    min-width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #b4663c;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Inter, sans-serif;
+    font-size: 10px;
+    line-height: 1;
+}
+
 .social-icon svg {
     color: #8A4F31;
     font-size: 18px;

@@ -171,7 +171,8 @@
 .menu-title h5 {
     color: #FFE4C9;
 }
-.btn-product a {
+.btn-product a,
+.btn-product button {
     color: #fff;
     font-family: Inter;
     font-weight: 700;
@@ -181,6 +182,11 @@
     text-decoration: none;
     border-bottom: 1px solid #fff;
     padding-bottom: 5px;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+    background: transparent;
+    cursor: pointer;
 }
 .btn-product svg {
     font-size: 18px;
@@ -211,7 +217,8 @@
     transition: all 0.3s ease;
 }
 
-.menu-title:hover .btn-product a {
+.menu-title:hover .btn-product a,
+.menu-title:hover .btn-product button {
     color: #FFE0BE;
     border-color: #FFE0BE;
 }

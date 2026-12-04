@@ -1,0 +1,112 @@
+.privacy-content-section {
+  padding: var(--site-section-space) var(--site-content-gutter);
+  background: #fffaf4;
+}
+
+.privacy-content-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.privacy-intro {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 38px;
+}
+
+.privacy-intro span {
+  color: #a9663c;
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+
+.privacy-intro h2 {
+  font-family: "Fredoka", sans-serif;
+  font-size: clamp(32px, 4vw, 44px);
+  color: #392719;
+  margin: 12px 0;
+  line-height: 1.15;
+}
+
+.privacy-intro p {
+  max-width: 660px;
+  margin: 0 auto;
+  color: #76695d;
+  font-family: "Inter", sans-serif;
+  line-height: 1.8;
+}
+
+.privacy-last-updated {
+  color: #76695d;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  padding: 15px 18px;
+  border: 1px solid #eadbca;
+  border-radius: 12px;
+  background: #f7ead9;
+  margin-bottom: 18px;
+}
+
+.privacy-last-updated strong {
+  color: #392719;
+}
+
+.privacy-policy-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.privacy-policy-item {
+  padding: 22px 24px;
+  border: 1px solid #eadbca;
+  border-radius: 16px;
+  background: #fffdf9;
+  box-shadow: 0 5px 16px rgba(95, 57, 32, 0.04);
+}
+
+.privacy-policy-item h3 {
+  color: #392719;
+  font-family: "Fredoka", sans-serif;
+  font-size: 20px;
+  margin: 0 0 9px;
+}
+
+.privacy-policy-item p {
+  color: #76695d;
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.privacy-policy-item a {
+  color: #8a4f31;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .privacy-content-section {
+    padding: var(--site-section-space-compact) 18px;
+  }
+
+  .privacy-intro {
+    margin-bottom: 30px;
+  }
+
+  .privacy-policy-item h3 {
+    font-size: 18px;
+  }
+
+  .privacy-policy-item {
+    padding: 19px;
+  }
+
+  .privacy-policy-item p {
+    font-size: 14px;
+  }
+}

@@ -8,6 +8,7 @@ import FooterLogo from "../../assets/868549bef0ace86ab0e19a29bdcb55041f8411de.pn
 import { FiPhone } from "react-icons/fi";
 import { FiMail } from "react-icons/fi";
 import { SlLocationPin } from "react-icons/sl";
+import { Link } from "react-router-dom";
 
 
 function Footer() {
@@ -39,10 +40,10 @@ function Footer() {
                                 Quick Links
                             </h4>
                             <ul className="footer-nav">
-                                <li><a href="#">Home</a></li>
-                                <li><a href="/our-story">Our Story</a></li>
-                                <li><a href="#">Why Choose Us</a></li>
-                                <li><a href="#">Contact Us</a></li>
+                                <li><Link to="/">Home</Link></li>
+                                <li><Link to="/our-story">Our Story</Link></li>
+                                <li><Link to="/jaggery-powder#why-choose-us">Why Choose Us</Link></li>
+                                <li><Link to="/contact-us">Contact Us</Link></li>
                             </ul>
                         </div>
                     </div>
@@ -52,10 +53,10 @@ function Footer() {
                                 Products
                             </h4>
                             <ul className="footer-nav">
-                                <li><a href="#">All Products</a></li>
-                                <li><a href="#">Jaggery Cubes</a></li>
-                                <li><a href="/jaggery-syrup">Jaggery Syrup</a></li>
-                                <li><a href="#">Gift Sets</a></li>
+                                <li><Link to="/shop">All Products</Link></li>
+                                <li><Link to="/jaggery-block">Jaggery Cubes</Link></li>
+                                <li><Link to="/jaggery-syrup">Jaggery Syrup</Link></li>
+                                <li><Link to="/gift-sets">Gift Sets</Link></li>
                             </ul>
                         </div>
                     </div>
@@ -65,10 +66,10 @@ function Footer() {
                                 Support
                             </h4>
                             <ul className="footer-nav">
-                                <li><a href="#">FAQs</a></li>
-                                <li><a href="#">Recipes</a></li>
-                                <li><a href="#">Privacy Policy</a></li>
-                                <li><a href="#">Terms & Conditions</a></li>
+                                <li><Link to="/faq">FAQs</Link></li>
+                                <li><Link to="/recipes">Recipes</Link></li>
+                                <li><Link to="/privacy-policy">Privacy Policy</Link></li>
+                                <li><Link to="/terms-and-conditions">Terms & Conditions</Link></li>
                             </ul>
                         </div>
                     </div>
